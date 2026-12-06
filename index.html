@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Capivara Music — Charts de Bateria (Offline)</title>
+  <meta name="description" content="Charts em 1 página focados em bateria para tablet de palco, 100% offline.">
+  <meta name="theme-color" content="#0b1120">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Capivara Music">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="./icons/icon.svg">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app-shell">
+
+    <!-- Stage Header -->
+    <header class="stage-header">
+      <div class="brand-left">
+        <img src="./icons/icon.svg" alt="Capivara Music" class="brand-logo" width="40" height="40">
+        <div class="song-head-info">
+          <div class="song-picker-row">
+            <button id="btn-prev-song" type="button" class="btn btn-icon no-print" title="Música anterior do repertório">‹</button>
+            <select id="song-select" class="song-select" aria-label="Selecionar música"></select>
+            <button id="btn-next-song" type="button" class="btn btn-icon no-print" title="Próxima música do repertório">›</button>
+            <span id="offline-pill" class="offline-pill no-print" title="Status do cache offline no tablet">● Carregando offline…</span>
+          </div>
+          <div id="song-meta" class="song-meta-row"></div>
+        </div>
+      </div>
+
+      <div class="header-controls no-print">
+        <!-- Metronome -->
+        <div class="metro-box">
+          <button id="bpm-down" type="button" class="bpm-step" title="Diminuir 1 BPM">−</button>
+          <button id="metro-toggle" type="button" class="metro-play" title="Iniciar/parar metrônomo (Espaço)">
+            <span id="metro-icon" class="play-tri">▶</span>
+            <span id="bpm-readout" class="mono">71 BPM</span>
+          </button>
+          <button id="bpm-up" type="button" class="bpm-step" title="Aumentar 1 BPM">+</button>
+          <div class="beat-dots" aria-label="Tempos do compasso">
+            <span class="beat-dot"></span>
+            <span class="beat-dot"></span>
+            <span class="beat-dot"></span>
+            <span class="beat-dot"></span>
+          </div>
+          <button id="sound-toggle" type="button" class="btn btn-icon" title="Alternar clique sonoro">🔇</button>
+        </div>
+
+        <!-- Stage Helpers -->
+        <button id="btn-wakelock" type="button" class="btn" title="Manter a tela do tablet sempre acesa no palco">💡 Tela Acesa</button>
+        <button id="btn-theme" type="button" class="btn btn-icon" title="Alternar tema escuro (palco) / claro">☀️</button>
+
+        <!-- View Switch -->
+        <div class="seg-group">
+          <button id="mode-drum" type="button" class="seg-btn active">🥁 Bateria</button>
+          <button id="mode-full" type="button" class="seg-btn">🎸 Cifra</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Color-Coded Timeline + Toolbar -->
+    <section class="timeline-panel">
+      <div class="toolbar-row">
+        <div class="toolbar-left">
+          <span class="toolbar-label">Mapa</span>
+          <span id="active-summary" class="part-badge mono">01</span>
+        </div>
+
+        <div class="toolbar-right no-print">
+          <label class="check-label">
+            <input id="opt-dim-tacet" type="checkbox" checked>
+            <span>Apagar TACET</span>
+          </label>
+          <label class="check-label">
+            <input id="opt-chords" type="checkbox" checked>
+            <span>Acordes</span>
+          </label>
+          <button id="btn-cols" type="button" class="btn" title="Alternar número de colunas da grade">Grade: Auto</button>
+          <button id="btn-import" type="button" class="btn" title="Importar música em JSON para o tablet">➕ Importar</button>
+          <button id="btn-export" type="button" class="btn" title="Exportar JSON desta música com suas edições">⬇ JSON</button>
+          <button id="btn-print" type="button" class="btn btn-primary">🖨️ 1 Pág</button>
+          <input id="import-file" type="file" accept=".json,application/json" class="hidden">
+        </div>
+      </div>
+
+      <div id="timeline" class="timeline-grid"></div>
+    </section>
+
+    <!-- 1-PAGE DRUM VIEW -->
+    <main id="drum-view" class="dim-tacet-active">
+      <div id="drum-grid" class="drum-grid cols-4"></div>
+    </main>
+
+    <!-- FULL CHORD VIEW -->
+    <section id="full-view" class="hidden">
+      <div id="full-grid" class="full-grid"></div>
+    </section>
+
+    <!-- Color Legend Footer -->
+    <footer class="stage-footer">
+      <div id="color-legend" class="legend-list"></div>
+      <div class="footer-hint no-print">
+        <strong>→ PRÓXIMA</strong> avisa mudança de parte • <strong>✏️</strong> edita virada/kit • <strong>← / →</strong> navega • <strong>Espaço</strong> metrônomo
+      </div>
+    </footer>
+  </div>
+
+  <!-- Drum Cue Editor Modal -->
+  <div id="edit-modal" class="modal-backdrop hidden">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-heading">
+      <div class="modal-head">
+        <h2 id="modal-heading">Ajustar Ponto de Bateria</h2>
+        <button id="modal-close" type="button" class="btn">Fechar</button>
+      </div>
+
+      <div class="form-grid">
+        <label class="field">
+          <span>Intensidade (0 = Fora, 5 = Peso Máximo)</span>
+          <select id="ed-level">
+            <option value="0">0 — FORA (Tacet)</option>
+            <option value="1">1 — SUAVE (Aro / Chimbal)</option>
+            <option value="2">2 — CRESCENDO (Surdo + Bumbo)</option>
+            <option value="3">3 — CHEIO (Groove)</option>
+            <option value="4">4 — CLÍMAX (Ride / Condução)</option>
+            <option value="5">5 — PESO MÁXIMO (Crash)</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span>Status no cartão</span>
+          <input id="ed-status" type="text" placeholder="Ex: CHEIO, FORA, CRESCE">
+        </label>
+      </div>
+
+      <div class="field">
+        <span>Peças / Condução rápida:</span>
+        <div id="ed-kit-chips" class="chips-wrap"></div>
+      </div>
+
+      <label class="field">
+        <span>Levada / groove:</span>
+        <input id="ed-groove" type="text">
+      </label>
+
+      <label class="field">
+        <span>Virada / Transição / Ponto de atenção:</span>
+        <textarea id="ed-fill" rows="2"></textarea>
+      </label>
+
+      <div class="modal-actions">
+        <button id="modal-reset" type="button" class="btn">Restaurar padrão</button>
+        <button id="modal-save" type="button" class="btn btn-primary">Salvar no tablet</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

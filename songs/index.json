@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "songs": [
+    {
+      "id": "tu-es-e-ele-jvv",
+      "file": "./songs/tu-es-e-ele-jvv.json",
+      "title": "Tu És + É Ele (Ao Vivo no Jesus Vida Verão)",
+      "artists": "fhop music, Paulo & Rebeca, Emi Sousa",
+      "key": "A",
+      "bpm": 71,
+      "duration": "5:32"
+    },
+    {
+      "id": "tu-es-aguas-purificadoras",
+      "file": "./songs/tu-es-aguas-purificadoras.json",
+      "title": "Tu És + Águas Purificadoras (Ao Vivo)",
+      "artists": "fhop music (A Boa Parte)",
+      "key": "D",
+      "bpm": 71,
+      "duration": "7:57"
+    }
+  ]
+}

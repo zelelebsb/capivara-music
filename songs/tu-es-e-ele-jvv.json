@@ -1,0 +1,260 @@
+{
+  "id": "tu-es-e-ele-jvv",
+  "title": "Tu És + É Ele (Ao Vivo no Jesus Vida Verão)",
+  "artists": "fhop music, Paulo & Rebeca, Emi Sousa",
+  "key": "A",
+  "bpm": 71,
+  "timeSignature": "4/4",
+  "duration": "5:32",
+  "defaultCols": 4,
+  "partLabels": {
+    "it": "INTERLÚDIO",
+    "v": "VERSO",
+    "pr": "PRÉ",
+    "r1": "REFRÃO",
+    "r2": "É ELE",
+    "p": "PONTE",
+    "f": "FINAL"
+  },
+  "sections": [
+    {
+      "id": "s1", "seq": 1, "code": "R1", "type": "r1", "name": "REFRÃO 1 (ABERTURA)",
+      "level": 0, "status": "FORA / CLIMA",
+      "kit": ["Fora", "Prato suave"],
+      "groove": "Abertura ao vivo: congregação + base suave.",
+      "cueIn": "“Tu és quem a minh'alma esperou...”",
+      "cueOut": "“...O meu Salvador”",
+      "fill": "Tacet (ou swell bem leve no E final).",
+      "chords": "A · D · Bm7 · D · E",
+      "lines": [
+        { "c": "A                     D", "l": "Tu és quem a minh'alma esperou" },
+        { "c": "                 Bm7", "l": "A fonte da vida que me encontrou" },
+        { "c": "                 D", "l": "És o dom de Deus, o Messias" },
+        { "c": "       E", "l": "O meu Salvador" }
+      ]
+    },
+    {
+      "id": "s2", "seq": 2, "code": "It", "type": "it", "name": "INTERLÚDIO",
+      "level": 0, "status": "FORA / DEIXA",
+      "kit": ["Fora"],
+      "groove": "Instrumental (2 voltas) preparando Verso 1.",
+      "cueIn": "(F#m7 · E/G# · D · Bm7)",
+      "cueOut": "(F#m7 · E/G# · D)",
+      "fill": "Mantém tacet; sente o pulso firme em 71 BPM.",
+      "chords": "F#m7 · E/G# · D · Bm7",
+      "lines": [
+        { "c": "( F#m7  E/G#  D  Bm7 )", "l": "(Instrumental 1ª volta)" },
+        { "c": "( F#m7  E/G#  D )", "l": "(Instrumental 2ª volta → Verso 1)" }
+      ]
+    },
+    {
+      "id": "s3", "seq": 3, "code": "V1", "type": "v", "name": "VERSO 1",
+      "level": 1, "status": "SUAVE / ARO",
+      "kit": ["Aro (Cross-stick)", "Chimbal fechado"],
+      "groove": "Entra discreto (ou tacet até V2, conforme ensaio).",
+      "cueIn": "“Junto ao poço estava eu...”",
+      "cueOut": "“...Viu a sede que havia em mim”",
+      "fill": "Bumbo leve no 1 e aro no 3; sem sobrepor a voz.",
+      "chords": "F#m7 · E/G# · D2 · Bm7",
+      "lines": [
+        { "c": "F#m7              E/G#", "l": "Junto ao poço estava eu" },
+        { "c": "D2               Bm7", "l": "Quando um homem judeu" },
+        { "c": "F#m7     E/G#            D2", "l": "Viu a sede que havia em mim" }
+      ]
+    },
+    {
+      "id": "s4", "seq": 4, "code": "V2", "type": "v", "name": "VERSO 2",
+      "level": 1, "status": "SUAVE+",
+      "kit": ["Aro (Cross-stick)", "Chimbal fechado"],
+      "groove": "Mantém levada firme preparando o Pré-Refrão.",
+      "cueIn": "“Sem me ouvir, reconheceu...”",
+      "cueOut": "“...Uma água que jorra sem fim”",
+      "fill": "Pequena condução de bumbo/chimbal p/ ligar no Bm7 do Pré.",
+      "chords": "F#m · E/G# · D2 · Bm7",
+      "lines": [
+        { "c": "F#m     E/G#        D2       Bm7", "l": "Sem me ouvir, reconheceu e me ofereceu" },
+        { "c": "F#m7    E/G#          D2", "l": "Uma água que jorra sem fim" }
+      ]
+    },
+    {
+      "id": "s5", "seq": 5, "code": "Pr", "type": "pr", "name": "PRÉ-REFRÃO 1",
+      "level": 2, "status": "CRESCE 1",
+      "kit": ["Surdo + Bumbo", "Chimbal fechado"],
+      "groove": "Começa construção rítmica em colcheias no surdo/chimbal.",
+      "cueIn": "“Dá-me de beber, pois tenho sede”",
+      "cueOut": "“...já ouvi Teu falar” (repete Pré)",
+      "fill": "Atenção: NÃO abre ainda pro Refrão — repete o Pré-Refrão!",
+      "chords": "Bm7 · A/C# · D · A/C# · E",
+      "lines": [
+        { "c": "Bm7              A/C#", "l": "Dá-me de beber, pois tenho sede" },
+        { "c": "D                        A/C#", "l": "Não quero mais buscar em outras fontes" },
+        { "c": "Bm7              A/C#            D", "l": "Não precisarei aqui voltar pra minha sede saciar" },
+        { "c": "                 E", "l": "Uma vez que eu já ouvi Teu falar" }
+      ]
+    },
+    {
+      "id": "s6", "seq": 6, "code": "Pr", "type": "pr", "name": "PRÉ-REFRÃO 2",
+      "level": 2, "status": "CRESCE FORTE",
+      "kit": ["Surdo + Bumbo", "Caixa cheia", "Virada"],
+      "groove": "Crescendo progressivo (surdo + bumbo + caixa crescente).",
+      "cueIn": "“Dá-me de beber...” (2ª volta)",
+      "cueOut": "“...já ouvi Seu falar”",
+      "fill": "No acorde E: crescendo de caixa/surdo + virada cheia p/ o tempo 1 do A!",
+      "chords": "Bm7 · A/C# · D · A/C# · E",
+      "lines": [
+        { "c": "Bm7              A/C#", "l": "Dá-me de beber, pois tenho sede" },
+        { "c": "D                        A/C#", "l": "Não quero mais buscar em outras fontes" },
+        { "c": "Bm7              A/C#            D", "l": "Não precisarei aqui voltar pra minha sede saciar" },
+        { "c": "                 E", "l": "Uma vez que eu já ouvi Seu falar" }
+      ]
+    },
+    {
+      "id": "s7", "seq": 7, "code": "R1", "type": "r1", "name": "REFRÃO 1 (1ª)",
+      "level": 3, "status": "CHEIO",
+      "kit": ["Chimbal aberto", "Caixa cheia"],
+      "groove": "Groove aberto e firme em 4/4 (bumbo marcando 1 e 'e' do 2).",
+      "cueIn": "“Tu és quem a minh'alma esperou”",
+      "cueOut": "“...O meu Salvador” (repete R1)",
+      "fill": "Ataque no 1 do A; mantém energia sólida p/ crescer na 2ª volta.",
+      "chords": "A · D · Bm7 · D · E",
+      "lines": [
+        { "c": "A                     D", "l": "Tu és quem a minh'alma esperou" },
+        { "c": "                 Bm7", "l": "A fonte da vida que me encontrou" },
+        { "c": "                 D", "l": "És o dom de Deus, o Messias" },
+        { "c": "       E", "l": "O meu Salvador" }
+      ]
+    },
+    {
+      "id": "s8", "seq": 8, "code": "R1", "type": "r1", "name": "REFRÃO 1 (2ª)",
+      "level": 4, "status": "CHEIO+",
+      "kit": ["Ride (Condução)", "Caixa cheia", "Virada"],
+      "groove": "Passa p/ condução aberta (ride/crash) elevando a dinâmica.",
+      "cueIn": "“Tu és...” (2ª volta)",
+      "cueOut": "“...O meu Salvador”",
+      "fill": "DEIXA CRÍTICA: virada firme no E emendando direto no D de “E é Ele”!",
+      "chords": "A · D · Bm7 · D · E",
+      "lines": [
+        { "c": "A                     D", "l": "Tu és quem a minh'alma esperou" },
+        { "c": "                 Bm7", "l": "A fonte da vida que me encontrou" },
+        { "c": "                 D", "l": "És o dom de Deus, o Messias" },
+        { "c": "       E", "l": "O meu Salvador" }
+      ]
+    },
+    {
+      "id": "s9", "seq": 9, "code": "R2", "type": "r2", "name": "É ELE (1ª)",
+      "level": 3, "status": "CHEIO (MEDLEY)",
+      "kit": ["Ride (Condução)", "Caixa cheia"],
+      "groove": "Groove largo de refrão worship; acentua mudanças D → E11 → F#m.",
+      "cueIn": "“E é Ele / Por Ele que eu estou...”",
+      "cueOut": "“...Dono dos meus dias” (repete)",
+      "fill": "Marca bem a entrada no D (“E é Ele”) e segura groove contínuo.",
+      "chords": "D · E11 · F#m · C#m7 · D · E11",
+      "lines": [
+        { "c": "D            E11               F#m", "l": "E é Ele, por Ele que eu estou gastando a minha vida" },
+        { "c": "C#m7                      D", "l": "Perdendo tudo por amor e com alegria" },
+        { "c": "E11", "l": "Dono dos meus dias" }
+      ]
+    },
+    {
+      "id": "s10", "seq": 10, "code": "R2", "type": "r2", "name": "É ELE (2ª)",
+      "level": 4, "status": "INTENSO",
+      "kit": ["Crash (Ataque)", "Caixa cheia", "Virada"],
+      "groove": "Sustenta pressão máxima antes de abrir espaço p/ a Ponte.",
+      "cueIn": "“E é Ele...” (2ª volta)",
+      "cueOut": "“...Dono dos meus dias”",
+      "fill": "No E11 final: fecha/derruba no prato p/ preparar “E Ele virá”.",
+      "chords": "D · E11 · F#m · C#m7 · D · E11",
+      "lines": [
+        { "c": "D            E11               F#m", "l": "E é Ele, por Ele que eu estou gastando a minha vida" },
+        { "c": "C#m7                      D", "l": "Perdendo tudo por amor e com alegria" },
+        { "c": "E11", "l": "Dono dos meus dias" }
+      ]
+    },
+    {
+      "id": "s11", "seq": 11, "code": "P", "type": "p", "name": "PONTE 1 (ELE VIRÁ)",
+      "level": 2, "status": "RECUA → CRESCE",
+      "kit": ["Surdo + Bumbo", "Prato suave"],
+      "groove": "Recua a caixa e conduz em pulsação crescente (surdo/bumbo).",
+      "cueIn": "“E Ele virá / Soberano em poder...”",
+      "cueOut": "“...traz consigo a sua recompensa”",
+      "fill": "Mantém controle na 1ª volta p/ ter espaço de explodir na Ponte 2.",
+      "chords": "A · A7 · F#m · D · E11",
+      "lines": [
+        { "c": "A                 A7         F#m", "l": "E Ele virá, soberano em poder, Ele virá" },
+        { "c": "                   D               E11", "l": "E o governo está Nele, vejam, Ele traz consigo a sua recompensa" }
+      ]
+    },
+    {
+      "id": "s12", "seq": 12, "code": "P", "type": "p", "name": "PONTE 2 (CLÍMAX)",
+      "level": 4, "status": "CRESCE AO MÁXIMO",
+      "kit": ["Surdo + Bumbo", "Caixa cheia", "Virada"],
+      "groove": "Subida harmônica (F#m → G#m → A → Bm → D → E11)!",
+      "cueIn": "“Ele virá / Soberano em poder...”",
+      "cueOut": "“...sua recompensa”",
+      "fill": "VIRADA PRINCIPAL: cresce forte em Bm → D → E11 e explode no Crash!",
+      "chords": "F#m · G#m · A · Bm · D · E11",
+      "lines": [
+        { "c": "F#m              G#m         A", "l": "Ele virá, soberano em poder, Ele virá" },
+        { "c": "                   Bm         D     E11", "l": "E o governo está Nele, vejam, Ele traz consigo a sua recompensa" }
+      ]
+    },
+    {
+      "id": "s13", "seq": 13, "code": "R2", "type": "r2", "name": "É ELE (3ª — EXPLOSÃO)",
+      "level": 5, "status": "PESO MÁXIMO",
+      "kit": ["Crash (Ataque)", "Caixa cheia"],
+      "groove": "Crash conduzindo em semínimas/colcheias, caixa pesada no 3.",
+      "cueIn": "“E é Ele / Por Ele que eu estou...”",
+      "cueOut": "“...Dono dos meus dias” (1 de 3)",
+      "fill": "Segura energia no topo — são 3 voltas seguidas de “É Ele”!",
+      "chords": "D · E11 · F#m · C#m7 · D · E11",
+      "lines": [
+        { "c": "D            E11               F#m", "l": "E é Ele, por Ele que eu estou gastando a minha vida" },
+        { "c": "C#m7                      D", "l": "Perdendo tudo por amor e com alegria" },
+        { "c": "E11", "l": "Dono dos meus dias" }
+      ]
+    },
+    {
+      "id": "s14", "seq": 14, "code": "R2", "type": "r2", "name": "É ELE (4ª — CLÍMAX)",
+      "level": 5, "status": "PESO MÁXIMO",
+      "kit": ["Crash (Ataque)", "Caixa cheia", "Virada"],
+      "groove": "Mantém peso total; pequenas viradas de ligação p/ sustentar o pico.",
+      "cueIn": "“E é Ele...” (2 de 3)",
+      "cueOut": "“...Dono dos meus dias” (2 de 3)",
+      "fill": "Atenção: falta só mais 1 volta de “É Ele” depois desta.",
+      "chords": "D · E11 · F#m · C#m7 · D · E11",
+      "lines": [
+        { "c": "D            E11               F#m", "l": "E é Ele, por Ele que eu estou gastando a minha vida" },
+        { "c": "C#m7                      D", "l": "Perdendo tudo por amor e com alegria" },
+        { "c": "E11", "l": "Dono dos meus dias" }
+      ]
+    },
+    {
+      "id": "s15", "seq": 15, "code": "R2", "type": "r2", "name": "É ELE (5ª — ÚLTIMA)",
+      "level": 5, "status": "PICO → FECHA",
+      "kit": ["Crash (Ataque)", "Caixa cheia", "Virada"],
+      "groove": "Última volta forte; prepara fechamento no final de “dias”.",
+      "cueIn": "“E é Ele...” (3 de 3)",
+      "cueOut": "“...Dono dos meus dias”",
+      "fill": "No E11 final: faz a chamada p/ bater junto com a banda no 1 do A!",
+      "chords": "D · E11 · F#m · C#m7 · D · E11",
+      "lines": [
+        { "c": "D            E11               F#m", "l": "E é Ele, por Ele que eu estou gastando a minha vida" },
+        { "c": "C#m7                      D", "l": "Perdendo tudo por amor e com alegria" },
+        { "c": "E11", "l": "Dono dos meus dias" }
+      ]
+    },
+    {
+      "id": "s16", "seq": 16, "code": "F", "type": "f", "name": "FINAL",
+      "level": 0, "status": "FECHA NO 1",
+      "kit": ["Crash (Ataque)", "Prato suave"],
+      "groove": "Ataque cheio no 1 do A e deixa soar (swell se a banda segurar).",
+      "cueIn": "“E Ele virá” (Resolução em A)",
+      "cueOut": "Fim da música (5:32)",
+      "fill": "Olho no dirigente/banda p/ o corte final limpo.",
+      "chords": "A (Resolução)",
+      "lines": [
+        { "c": "A", "l": "E Ele virá (Encerramento — resolução em A)" }
+      ]
+    }
+  ]
+}

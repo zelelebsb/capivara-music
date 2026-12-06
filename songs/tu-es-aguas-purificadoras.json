@@ -1,0 +1,324 @@
+{
+  "id": "tu-es-aguas-purificadoras",
+  "title": "Tu És + Águas Purificadoras (Ao Vivo)",
+  "artists": "fhop music (A Boa Parte)",
+  "key": "D",
+  "bpm": 71,
+  "timeSignature": "4/4",
+  "duration": "7:57",
+  "defaultCols": 6,
+  "partLabels": {
+    "it": "INTRO / PASS",
+    "v": "VERSO",
+    "pr": "PRÉ",
+    "r1": "CORO",
+    "p": "ÁGUAS",
+    "r2": "CORO FINAL",
+    "f": "FINAL"
+  },
+  "sections": [
+    {
+      "id": "a1", "seq": 1, "code": "I", "type": "it", "name": "INTRO", "time": "0:00",
+      "level": 0, "status": "FORA (VIOLÃO)",
+      "kit": ["Fora"],
+      "groove": "Só violão dedilhado — bateria em silêncio.",
+      "cueIn": "(Bm7 · A/C# · G · Em7)",
+      "cueOut": "Prepara Verso 1",
+      "fill": "Tacet total.",
+      "chords": "Bm7 · A/C# · G · Em7",
+      "lines": [
+        { "c": "Bm7         A/C#    G   Em7    |", "l": "[Intro]" },
+        { "c": "( Bm7     A/C#     G   Em7      Bm7    A/C#   G )", "l": "(Instrumental — apenas violão dedilhado)" }
+      ]
+    },
+    {
+      "id": "a2", "seq": 2, "code": "V1", "type": "v", "name": "VERSO 1", "time": "0:07",
+      "level": 0, "status": "FORA (VIOLÃO)",
+      "kit": ["Fora"],
+      "groove": "Voz + violão apenas.",
+      "cueIn": "“Junto ao poço estava eu...”",
+      "cueOut": "“...água que jorra sem fim”",
+      "fill": "Mantém tacet — clima íntimo.",
+      "chords": "Bm7 · A/C# · G · Em7",
+      "lines": [
+        { "c": "Bm7                      A/C#", "l": "Junto ao poço            estava eu" },
+        { "c": "G                          Em7", "l": "Quando um homem judeu" },
+        { "c": "      Bm7        A/C#                  G", "l": "Viu a sede que havia em mim" },
+        { "c": "Bm7               A/C#", "l": "     Sem me ouvir,           conheceu" },
+        { "c": "G          Em7               Bm7", "l": "E me ofereceu uma            água que" },
+        { "c": "A/C#       G", "l": "jorra sem fim" }
+      ]
+    },
+    {
+      "id": "a3", "seq": 3, "code": "Pr1", "type": "pr", "name": "PRÉ-REFRÃO 1", "time": "0:34",
+      "level": 0, "status": "DEIXA (TECLADO)",
+      "kit": ["Fora", "Virada"],
+      "groove": "Entra teclado + violão; bateria aguarda a deixa final.",
+      "cueIn": "“Dá-me de beber, pois tenho sede”",
+      "cueOut": "“...já ouvi Teu falar”",
+      "fill": "Prepara virada no A4 → A para entrar cheio com a banda no C1!",
+      "chords": "Em7 · D/F# · G · A4 A",
+      "lines": [
+        { "c": "Em7                       D/F#", "l": "Dá-me de beber, pois tenho sede" },
+        { "c": "                    G", "l": "Não quero mais buscar em outras" },
+        { "c": "      D/F#", "l": "fon__tes" },
+        { "c": "Em7                      D/F#", "l": "Não precisarei aqui voltar pra" },
+        { "c": "                  G", "l": "minha sede saciar" },
+        { "c": "                      A4       A", "l": "Uma vez que eu já ouvi Teu falar" }
+      ]
+    },
+    {
+      "id": "a4", "seq": 4, "code": "C1", "type": "r1", "name": "CORO 1", "time": "1:01",
+      "level": 3, "status": "ENTRA CHEIO",
+      "kit": ["Chimbal aberto", "Caixa cheia"],
+      "groove": "Entra a banda toda no 1! Groove firme em 71 BPM.",
+      "cueIn": "“Tu és por quem a minh'alma esperou”",
+      "cueOut": "“...O meu Salvador”",
+      "fill": "No fim do A4 → A, derruba no prato p/ a Passagem suave.",
+      "chords": "D · G · Em · D/F# G · A4 A",
+      "lines": [
+        { "c": "    D                            G", "l": "Tu és por quem a minh'alma esperou" },
+        { "c": "                    Em", "l": "A fonte da vida que me encontrou" },
+        { "c": "                    D/F# G", "l": "És o dom de Deus, o Mes___sias" },
+        { "c": "        A4 A", "l": "O meu Salvador" }
+      ]
+    },
+    {
+      "id": "a5", "seq": 5, "code": "In", "type": "it", "name": "PASSAGEM", "time": "1:28",
+      "level": 0, "status": "FORA / DIMINUI",
+      "kit": ["Fora", "Prato suave"],
+      "groove": "Só violão, teclado e guitarra fazendo a cama.",
+      "cueIn": "(Bm7 · A/C# · G · Em7)",
+      "cueOut": "Transição p/ Verso 2",
+      "fill": "Deixa o prato soar e prepara aro leve p/ Verso 2.",
+      "chords": "Bm7 · A/C# · G · Em7",
+      "lines": [
+        { "c": "( Bm7     A/C#     G   Em7      Bm7    A/C#   G )", "l": "(Transição p/ Verso 2)" }
+      ]
+    },
+    {
+      "id": "a6", "seq": 6, "code": "V2", "type": "v", "name": "VERSO 2", "time": "1:41",
+      "level": 1, "status": "SUAVE / ARO",
+      "kit": ["Aro (Cross-stick)", "Chimbal fechado"],
+      "groove": "Entra suave com baixo + aro/chimbal fechado.",
+      "cueIn": "“Junto ao poço estava eu...”",
+      "cueOut": "“...água que jorra sem fim”",
+      "fill": "Mantém controlado preparando crescendo do Pr2.",
+      "chords": "Bm7 · A/C# · G · Em7",
+      "lines": [
+        { "c": "Bm7                      A/C#", "l": "Junto ao poço           estava eu" },
+        { "c": "G                          Em7", "l": "Quando um homem judeu" },
+        { "c": "      Bm7        A/C#                  G", "l": "Viu a sede que havia em mim" },
+        { "c": "Bm7               A/C#", "l": "     Sem me ouvir,           conheceu" },
+        { "c": "G          Em7               Bm7", "l": "E me ofereceu uma            água que" },
+        { "c": "A/C#       G", "l": "jorra sem fim" }
+      ]
+    },
+    {
+      "id": "a7", "seq": 7, "code": "Pr2", "type": "pr", "name": "PRÉ-REFRÃO 2", "time": "2:08",
+      "level": 2, "status": "CRESCENDO",
+      "kit": ["Surdo + Bumbo", "Caixa cheia", "Virada"],
+      "groove": "Cresce progressivamente abrindo chimbal.",
+      "cueIn": "“Dá-me de beber, pois tenho sede”",
+      "cueOut": "“...já ouvi Teu falar”",
+      "fill": "Virada firme no A4 → A caindo cheio no Coro 2!",
+      "chords": "Em7 · D/F# · G · A4 A",
+      "lines": [
+        { "c": "Em7                       D/F#", "l": "Dá-me de beber, pois tenho sede" },
+        { "c": "                    G", "l": "Não quero mais buscar em outras" },
+        { "c": "      D/F#", "l": "fon__tes" },
+        { "c": "Em7                      D/F#", "l": "Não precisarei aqui voltar pra" },
+        { "c": "                  G", "l": "minha sede saciar" },
+        { "c": "                      A4       A", "l": "Uma vez que eu já ouvi Teu falar" }
+      ]
+    },
+    {
+      "id": "a8", "seq": 8, "code": "C2", "type": "r1", "name": "CORO 2", "time": "2:36",
+      "level": 3, "status": "CHEIO",
+      "kit": ["Chimbal aberto", "Caixa cheia"],
+      "groove": "Groove cheio constante — guarda margem p/ C3.",
+      "cueIn": "“Tu és por quem a minh'alma esperou”",
+      "cueOut": "“...O meu Salvador” (repete)",
+      "fill": "Pequena virada ligando pro C3 mais aberto.",
+      "chords": "D · G · D/F# Em · D/F# G · A",
+      "lines": [
+        { "c": "    D                            G", "l": "Tu és por quem a minh'alma esperou" },
+        { "c": "                    D/F#   Em", "l": "A fonte da vida que me encontrou" },
+        { "c": "                    D/F# G", "l": "És o dom de Deus, o Mes___sias" },
+        { "c": "        A", "l": "O meu Salvador" }
+      ]
+    },
+    {
+      "id": "a9", "seq": 9, "code": "C3", "type": "r1", "name": "CORO 3", "time": "3:03",
+      "level": 4, "status": "CRESCE MAIS",
+      "kit": ["Ride (Condução)", "Caixa cheia"],
+      "groove": "Abre condução (ride/crash) elevando energia.",
+      "cueIn": "“Tu és...” (2ª volta)",
+      "cueOut": "“...O meu Salvador”",
+      "fill": "RECUA BANDA no fim do A — bateria sai p/ Pr3!",
+      "chords": "D · G · Em · D/F# G · A",
+      "lines": [
+        { "c": "    D                            G", "l": "Tu és por quem a minh'alma esperou" },
+        { "c": "                    Em", "l": "A fonte da vida que me encontrou" },
+        { "c": "                    D/F# G", "l": "És o dom de Deus, o Mes___sias" },
+        { "c": "        A", "l": "O meu Salvador" }
+      ]
+    },
+    {
+      "id": "a10", "seq": 10, "code": "Pr3", "type": "pr", "name": "PRÉ-REFRÃO 3", "time": "3:30",
+      "level": 0, "status": "FORA (RECUA)",
+      "kit": ["Fora"],
+      "groove": "Banda recua sem bateria (violão, teclado, baixo, guita).",
+      "cueIn": "“Dá-me de beber...” (baixo)",
+      "cueOut": "“...já ouvi Teu falar”",
+      "fill": "Prepara entrada crescendo forte já no início do Pr4.",
+      "chords": "Em7 · D/F# · G · A4 A",
+      "lines": [
+        { "c": "Em7                         D/F#", "l": "Dá-me de beber, pois tenho sede" },
+        { "c": "                    G", "l": "Não quero mais buscar em outras" },
+        { "c": "      D/F#", "l": "fon__tes" },
+        { "c": "Em7                      D/F#", "l": "Não precisarei aqui voltar pra" },
+        { "c": "                  G", "l": "minha sede saciar" },
+        { "c": "                      A4         A", "l": "Uma vez que eu já ouvi Teu falar" }
+      ]
+    },
+    {
+      "id": "a11", "seq": 11, "code": "Pr4", "type": "pr", "name": "PRÉ-REFRÃO 4", "time": "3:58",
+      "level": 2, "status": "CRESCE FORTE",
+      "kit": ["Surdo + Bumbo", "Caixa cheia", "Virada"],
+      "groove": "Volta crescendo forte no surdo + bumbo + caixa.",
+      "cueIn": "“Dá-me de beber...” (cresce)",
+      "cueOut": "“...já ouvi Teu falar”",
+      "fill": "Explode no A4 → A com virada forte p/ o Coro 4!",
+      "chords": "Em7 · D/F# · G · A4 A",
+      "lines": [
+        { "c": "Em7                         D/F#", "l": "Dá-me de beber, pois tenho sede" },
+        { "c": "                    G", "l": "Não quero mais buscar em outras" },
+        { "c": "      D/F#", "l": "fon__tes" },
+        { "c": "Em7                      D/F#", "l": "Não precisarei aqui voltar pra" },
+        { "c": "                  G", "l": "minha sede saciar" },
+        { "c": "                      A4         A", "l": "Uma vez que eu já ouvi Teu falar" }
+      ]
+    },
+    {
+      "id": "a12", "seq": 12, "code": "C4", "type": "r1", "name": "CORO 4", "time": "4:25",
+      "level": 3, "status": "CHEIO",
+      "kit": ["Chimbal aberto", "Caixa cheia"],
+      "groove": "Cheio e sólido preparando C5.",
+      "cueIn": "“Tu és por quem a minh'alma esperou”",
+      "cueOut": "“...O meu Salvador” (repete)",
+      "fill": "Mantém pressão constante p/ emendar no C5.",
+      "chords": "D · G · Em · D/F# G · A4 A",
+      "lines": [
+        { "c": "    D                            G", "l": "Tu és por quem a minh'alma esperou" },
+        { "c": "                    Em", "l": "A fonte da vida que me encontrou" },
+        { "c": "                    D/F# G", "l": "És o dom de Deus, o Mes___sias" },
+        { "c": "        A4   A", "l": "O meu Salvador" }
+      ]
+    },
+    {
+      "id": "a13", "seq": 13, "code": "C5", "type": "r1", "name": "CORO 5", "time": "4:52",
+      "level": 3, "status": "INTENSO",
+      "kit": ["Ride (Condução)", "Caixa cheia", "Virada"],
+      "groove": "Cheio/intenso preparando a virada pro medley.",
+      "cueIn": "“Tu és...” (intenso)",
+      "cueOut": "“...O meu Salvador”",
+      "fill": "Passagem firme no A4 → A emendando em “Quero beber do Teu rio”!",
+      "chords": "D · G · Em · D/F# G · A4 A",
+      "lines": [
+        { "c": "    D                            G", "l": "Tu és por quem a minh'alma esperou" },
+        { "c": "                    Em", "l": "A fonte da vida que me encontrou" },
+        { "c": "                    D/F# G", "l": "És o dom de Deus, o Mes___sias" },
+        { "c": "        A4   A", "l": "O meu Salvador" }
+      ]
+    },
+    {
+      "id": "a14", "seq": 14, "code": "AP1", "type": "p", "name": "ÁGUAS 1", "time": "5:17",
+      "level": 4, "status": "CRESCE MAIS",
+      "kit": ["Ride (Condução)", "Caixa cheia"],
+      "groove": "Condução aberta e fluida; marca bem Bm7 → G → A4 A.",
+      "cueIn": "“Quero beber do Teu rio, Senhor”",
+      "cueOut": "“...Fonte de águas vivas”",
+      "fill": "Sustenta energia crescente p/ a 2ª volta (clímax).",
+      "chords": "D · D/F# · G · Em A9 · Bm7 G A",
+      "lines": [
+        { "c": "     D                  D4          D", "l": "Quero beber do Teu rio, Senhor" },
+        { "c": "     D/F#", "l": "" },
+        { "c": "     G         D/F#", "l": "Sacia a minha sede, lava o meu" },
+        { "c": "     Em       A9", "l": "interior" },
+        { "c": "          Bm7               G", "l": "Eu quero fluir em Tuas águas" },
+        { "c": "          A9", "l": "" },
+        { "c": "          Bm7   F#m7           G", "l": "Eu quero beber da Tua fonte" },
+        { "c": "                       A4 A", "l": "Fonte de águas vivas" }
+      ]
+    },
+    {
+      "id": "a15", "seq": 15, "code": "AP2", "type": "p", "name": "ÁGUAS 2", "time": "5:51",
+      "level": 4, "status": "CLÍMAX",
+      "kit": ["Crash (Ataque)", "Caixa cheia", "Virada"],
+      "groove": "Empurra ao máximo na última frase.",
+      "cueIn": "“Quero beber do Teu rio...” (2ª)",
+      "cueOut": "“...Fonte de águas vivas”",
+      "fill": "VIRADA GRANDE no A4 → A explodindo no Coro Final!",
+      "chords": "D · D/F# · G · Em A9 · Bm7 G A",
+      "lines": [
+        { "c": "     D                  D4          D", "l": "Quero beber do Teu rio, Senhor" },
+        { "c": "     D/F#", "l": "" },
+        { "c": "     G         D/F#", "l": "Sacia a minha sede, lava o meu" },
+        { "c": "     Em       A9", "l": "interior" },
+        { "c": "          Bm7               G", "l": "Eu quero fluir em Tuas águas" },
+        { "c": "          A9", "l": "" },
+        { "c": "          Bm7   F#m7           G", "l": "Eu quero beber da Tua fonte" },
+        { "c": "                       A4 A", "l": "Fonte de águas vivas" }
+      ]
+    },
+    {
+      "id": "a16", "seq": 16, "code": "CF1", "type": "r2", "name": "CORO FINAL 1", "time": "6:25",
+      "level": 5, "status": "PESO MÁXIMO",
+      "kit": ["Crash (Ataque)", "Caixa cheia"],
+      "groove": "Crash + caixa pesada — harmonia dramática!",
+      "cueIn": "“Tu és...” (D → C → G → Gm/Bb)",
+      "cueOut": "“...O meu Salvador” (repete)",
+      "fill": "Acentua os ataques de C e Gm/Bb junto com baixo e guitarra!",
+      "chords": "D · C · G · Gm/Bb · A4 A",
+      "lines": [
+        { "c": "     D                            C", "l": "Tu és por quem a minh'alma esperou" },
+        { "c": "                           G", "l": "A fonte da vida que me encontrou" },
+        { "c": "                       Gm/Bb", "l": "És o dom de Deus, o Messias" },
+        { "c": "       A4   A", "l": "O meu Salvador" }
+      ]
+    },
+    {
+      "id": "a17", "seq": 17, "code": "CF2", "type": "r2", "name": "CORO FINAL 2", "time": "6:53",
+      "level": 5, "status": "PICO → DIMINUI",
+      "kit": ["Crash (Ataque)", "Caixa cheia", "Virada"],
+      "groove": "Mantém peso máximo até Gm/Bb → A4 A e derruba.",
+      "cueIn": "“Tu és...” (última volta forte)",
+      "cueOut": "“...O meu Salvador”",
+      "fill": "Desacelera no A4 → A e solta no prato p/ coro final suave.",
+      "chords": "D · C · G · Gm/Bb · A4 A",
+      "lines": [
+        { "c": "    D                            C", "l": "Tu és por quem a minh'alma esperou" },
+        { "c": "                     G", "l": "A fonte da vida que me encontrou" },
+        { "c": "                       Gm/Bb", "l": "És o dom de Deus, o Messias" },
+        { "c": "       A4   A", "l": "O meu Salvador" }
+      ]
+    },
+    {
+      "id": "a18", "seq": 18, "code": "C6", "type": "f", "name": "ENCERRAMENTO", "time": "7:19",
+      "level": 0, "status": "FORA / SUAVE",
+      "kit": ["Fora", "Prato suave"],
+      "groove": "Último refrão suave (violão + teclado) fechando em D.",
+      "cueIn": "“Tu és...” (suave) / (Bm7 A/C# G)",
+      "cueOut": "Resolução suave em D (7:57)",
+      "fill": "Fora (ou só prato leve de sustentação) — resolve limpo em D.",
+      "chords": "D · G · Em7 · G · A → D",
+      "lines": [
+        { "c": "    D                            G", "l": "Tu és por quem a minh'alma esperou" },
+        { "c": "                    Em7", "l": "A fonte da vida que me encontrou" },
+        { "c": "                    G", "l": "És o dom de Deus, o Messias" },
+        { "c": "        A           D", "l": "O meu Salvador (Encerramento suave — resolução em D)" }
+      ]
+    }
+  ]
+}
